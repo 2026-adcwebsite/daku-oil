@@ -6,12 +6,18 @@ mobileMenuBtn.addEventListener('click', () => {
     mobileMenu.classList.toggle('hidden');
 });
 
+// Mbyll menyne ne mobile pasi klikohet nje lidhje
+document.querySelectorAll('#mobileMenu a').forEach(link => {
+    link.addEventListener('click', () => {
+        if (window.innerWidth < 640) mobileMenu.classList.add('hidden');
+    });
+});
+
 window.addEventListener('scroll', () => {
-  if (window.scrollY > 100) {
-    navbar.classList.add('fixed', 'top-0', 'left-0', 'w-full', 'z-10', 'scrolled-navbar');
-     myElement.classList.add('active');
-  } else {
-    navbar.classList.remove('fixed', 'top-0', 'left-0', 'w-full', 'z-10', 'scrolled-navbar');
-     myElement.classList.remove('active');
-  }
-})
+    const classes = ['fixed', 'top-0', 'left-0', 'w-full', 'z-10', 'scrolled-navbar'];
+    if (window.scrollY > 100) {
+        navbar.classList.add(...classes);
+    } else {
+        navbar.classList.remove(...classes);
+    }
+});

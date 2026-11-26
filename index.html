@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Daku Oil</title>
     <!-- css link -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- fontawesome link -->
@@ -19,10 +19,11 @@
         --color-accent: #6C6C6C;
     }
     .scrolled-navbar {
-        background-color: rgba(10, 61, 145, 0.658); /* Red with opacity */
+        background-color: rgba(10, 61, 145, 0.658); /* Blue with opacity */
         backdrop-filter: blur(10px);
         animation: slideDown 0.4s ease-out forwards;
         }
+    html { scroll-behavior: smooth; }
     @keyframes slideDown {
         0% {
             top: -100px;
@@ -38,12 +39,12 @@
 
 </head>
 
-<body>
+<body id="top">
     <header>
         <!-- first navbar -->
         <nav class="bg-[#282828] text-white pb-1">
-            <div class="max-w-screen-lg w-11/12 mx-auto flex justify-between items-center py-4">
-                <div class="sm:flex justify-start items-center space-x-4">
+            <div class="max-w-screen-lg w-11/12 mx-auto flex justify-between items-center py-3 text-sm sm:text-base">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:space-x-4">
                     <p>
                         <span><i class="fa-solid fa-envelope"></i></span>
                         <span>dakuoil@hotmail.com</span>
@@ -53,7 +54,7 @@
                         <span>0692017761</span>
                     </p>
                 </div>
-                <div class="space-x-4">
+                <div class="space-x-4 hidden sm:block">
                     <span class="hover:text-secondary"><i class="fa-brands fa-facebook-f"></i></span>
                     <span class="hover:text-secondary"><i class="fa-brands fa-twitter"></i></span>
                     <span class="hover:text-secondary"><i class="fa-brands fa-linkedin-in"></i></span>
@@ -65,19 +66,19 @@
         <!-- second navbar -->
         <nav id="navbar" class="bg-secondary text-white ease-in-out duration-500">
             <div class="relative sm:static max-w-screen-lg w-11/12 mx-auto flex justify-between items-center py-4">
-                <div><img src="images/Logo.png" alt=""></div>
+                <div><img class="h-12 w-auto" src="images/Logo1.png" alt="Daku Oil"></div>
                 <div id="mobileMenu" class="hidden sm:flex">
                     <ul
-                        class="top-18 space-y-4 sm:space-y-0 left-0 bg-secondary sm:bg-transparent w-full p-7 px-20 sm:p-0 sm:left-0 sm:top-0 absolute z-1 sm:static block sm:flex sm:items-center sm:justify-end sm:space-x-6 text-base">
+                        class="top-full space-y-4 sm:space-y-0 left-0 bg-secondary sm:bg-transparent w-full p-7 px-20 sm:p-0 sm:left-0 sm:top-0 absolute z-1 sm:static block sm:flex sm:items-center sm:justify-end sm:space-x-6 text-base">
                         <li class="text-lg group relative w-max">
-                            <a href="" id="home">Kreu</a>
+                            <a href="#top">Kreu</a>
                             <span
                                 class="absolute -bottom-1 left-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                             <span
                                 class="absolute -bottom-1 right-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                         </li>
                         <li class="text-lg group relative w-max">
-                            <a href="" id="home">Rreth Nesh</a>
+                            <a href="#sherbimet">Rreth Nesh</a>
                             <span
                                 class="absolute -bottom-1 left-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                             <span
@@ -85,21 +86,21 @@
                         </li>
  
                         <li class="text-lg group relative w-max">
-                            <a href="" id="home">Galeria</a>
+                            <a href="#galeria">Galeria</a>
                             <span
                                 class="absolute -bottom-1 left-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                             <span
                                 class="absolute -bottom-1 right-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                         </li>
                         <li class="text-lg group relative w-max">
-                            <a href="" id="home">Kontakt</a>
+                            <a href="#kontakt">Kontakt</a>
                             <span
                                 class="absolute -bottom-1 left-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                             <span
                                 class="absolute -bottom-1 right-1/2 w-0 transition-all h-0.5 bg-white group-hover:w-3/6"></span>
                         </li>
                         <button
-                            class="py-2 px-6 bg-transparent border-2 border-[#FFFFFF] text-white ml-4 hidden md:flex">CONTACT</button>
+                            class="py-2 px-6 bg-transparent border-2 border-[#FFFFFF] text-white ml-4 hidden md:flex">KONTAKT</button>
                     </ul>
                 </div>
                 <button id="mobileMenuBtn" class="sm:hidden font-extrabold text-4xl"><i
@@ -141,40 +142,40 @@
                     <img class="w-full h-auto object-cover" src="images/p4.png" alt="">
                 </div>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 mt-4 space-y-5 md:space-y-0">
+            <div id="sherbimet" class="grid grid-cols-1 md:grid-cols-2 mt-4 space-y-5 md:space-y-0 scroll-mt-20">
                 <div class="flex items-center justify-center flex-col m-10 md:m-0">
                     <h2 class="text-3xl font-bold mb-2">Shërbimet Tona</h2>
                     <p class="w-3/4 lg:w-1/2 text-center text-accent text-base">Zgjidhje të besueshme karburanti për individë, biznese dhe industri, me cilësi të garantuar dhe shërbim profesional.</p>
                 </div>
                 <div class="relative">
-                    <img src="images/p5.png" alt="" class="w-full h-auto object-cover">
+                    <img src="images/p5.png" loading="lazy" alt="" class="w-full h-auto object-cover">
                     <div class="absolute inset-0 bg-[#00000080]"></div>
-                    <div class="inset-0 absolute items-center justify-center flex text-white p-6">
-                        <h class="font-bold text-3xl">Rafineri moderne të naftës dhe gazit natyror.</h2>
+                    <div class="inset-0 absolute items-center justify-center flex flex-col text-white p-4 sm:p-6">
+                        <h2 class="font-bold text-xl sm:text-2xl md:text-3xl text-center">Rafineri moderne të naftës dhe gazit natyror.</h2>
                             <button
-                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-base">
+                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-sm sm:text-base">
                                 LEARN MORE
                             </button>
                     </div>
                 </div>
                 <div class="relative">
-                    <img class="w-full h-auto object-cover" src="images/p6.png" alt="">
+                    <img class="w-full h-auto object-cover" src="images/p6.png" loading="lazy" alt="">
                     <div class="absolute inset-0 bg-[#00000080]"></div>
-                    <div class="absolute inset-0 flex justify-center items-center text-white p-6">
-                        <h class="font-bold text-3xl">Furnizimi i industrive kombëtare.</h2>
+                    <div class="absolute inset-0 flex flex-col justify-center items-center text-white p-4 sm:p-6">
+                        <h2 class="font-bold text-xl sm:text-2xl md:text-3xl text-center">Furnizimi i industrive kombëtare.</h2>
                             <button
-                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-base">
+                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-sm sm:text-base">
                                 LEARN MORE
                             </button>
                     </div>
                 </div>
                 <div class="relative">
-                    <img class="w-full h-auto object-cover" src="images/p7.png" alt="">
+                    <img class="w-full h-auto object-cover" src="images/p7.png" loading="lazy" alt="">
                     <div class="absolute inset-0 bg-[#00000080]"></div>
-                    <div class="absolute inset-0 flex justify-center items-center text-white p-6">
-                        <h class="font-bold text-3xl">Shpërndarja dhe furnizimi kombëtar i karburantit.</h2>
+                    <div class="absolute inset-0 flex flex-col justify-center items-center text-white p-4 sm:p-6">
+                        <h2 class="font-bold text-xl sm:text-2xl md:text-3xl text-center">Shpërndarja dhe furnizimi kombëtar i karburantit.</h2>
                             <button
-                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-base">
+                                class="block mt-4 bg-secondary py-2 px-6 rounded font-semibold hover:bg-white hover:text-secondary transition-all duration-500 hover:opacity-70 text-sm sm:text-base">
                                 LEARN MORE
                             </button>
                     </div>
@@ -182,12 +183,12 @@
             </div>
         </section>
  
-        <section>
+        <section id="galeria" class="scroll-mt-20">
             <div class="flex items-center justify-center py-10">
                 <div
-                    class="w-11/12 sm:max-w-screen-md flex flex-col sm:flex-row space-y-5 sm:space-y-0 justify-center items-center space-x-5">
+                    class="w-11/12 sm:max-w-screen-md flex flex-col sm:flex-row space-y-5 sm:space-y-0 justify-center items-center sm:space-x-5">
                     <div class="relative">
-                        <img class="w-full object-cover h-auto" src="images/p9.png" alt="">
+                        <img class="w-full object-cover h-auto" src="images/p9.png" loading="lazy" alt="">
                         <div class="absolute inset-0 bg-[#00000090]"></div>
                         <div
                             class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center text-white">
@@ -196,7 +197,7 @@
                         </div>
                     </div>
                     <div class="relative">
-                        <img class="w-full object-cover h-auto" src="images/p10.png" alt="">
+                        <img class="w-full object-cover h-auto" src="images/p10.png" loading="lazy" alt="">
                         <div class="absolute inset-0 bg-[#00000090]"></div>
                         <div
                             class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center text-white">
@@ -205,7 +206,7 @@
                         </div>
                     </div>
                     <div class="relative">
-                        <img class="w-full object-cover h-auto" src="images/p11.png" alt="">
+                        <img class="w-full object-cover h-auto" src="images/p11.png" loading="lazy" alt="">
                         <div class="absolute inset-0 bg-[#00000090]"></div>
                         <div
                             class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center text-white">
@@ -217,21 +218,20 @@
             </div>
             <div class="flex justify-center items-center">
                 <p class="sm:w-11/12 sm:max-w-screen-md flex justify-end items-center gap-4 text-black font-bold">
-                    <span>MORE FROM THE BLLOG</span>
+                    <span>MORE FROM THE BLOG</span>
                     <i class="fa-solid fa-arrow-right"></i>
                 </p>
             </div>
         </section>
-        <section class="mt-10">
+        <section id="kontakt" class="mt-10 scroll-mt-20">
             <div>
-                <img src="images/Maps.png" alt="">
+                <img class="w-full h-48 sm:h-auto object-cover" src="images/Maps.png" alt="Harta" loading="lazy">
             </div>
             <div class="bg-secondary">
-                <div class="flex mx-auto items-center justify-center py-5 md:gap-15 gap-5 px-4 sm:px-0">
+                <div class="flex flex-col sm:flex-row mx-auto items-center justify-center py-5 md:gap-15 gap-4 px-4 sm:px-0 text-center">
                     <h2 class="text-white text-xl md:text-2xl font-bold">DAKU OIL - Furnizuesi më i madh në vend.</h2>
-                    </h2>
                     <button
-                        class="py-2 px-6 bg-transparent text-sm border-2 border-[#FFFFFF] text-white ml-4">CONTACT</button>
+                        class="py-2 px-6 bg-transparent text-sm border-2 border-[#FFFFFF] text-white sm:ml-4">KONTAKT</button>
                 </div>
             </div>
         </section>
@@ -239,7 +239,7 @@
         <section class="flex items-center justify-center bg-[#1F1F1F] text-white">
             <div class="w-11/12 sm:max-w-screen-lg flex flex-col sm:flex-row justify-between items-start py-10 gap-10">
                 <div class="sm:w-1/3 sm:mr-10 space-y-5">
-                    <img class="w-36 h-auto" src="images/Logo.png" alt="">
+                    <img class="w-24 h-auto" src="images/Logo1.png" alt="Daku Oil">
                     <p class="text-sm">
                         <span><i class="fa-solid fa-envelope"></i></span>
                         <span>dakuoil@hotmail.com</span>
@@ -249,7 +249,7 @@
                         <span>0692017761</span>
                     </p>
                     <p class="text-sm">
-                        <span><i class="fa-solid fa-phone"></i></span>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
                         <span>RRUGA ELEZ ISUFI, 1000 - Tiranë</span>
                     </p>
                     <div class="space-x-4 flex justify-start">
